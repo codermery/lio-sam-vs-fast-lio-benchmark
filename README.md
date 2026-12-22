@@ -29,10 +29,10 @@
 
 | Algorithm | ATE RMSE [m] | ATE Mean [m] | ATE Max [m] | RPE RMSE [m] | RPE Mean [m] |
 |-----------|:------------:|:------------:|:-----------:|:------------:|:------------:|
-| LIO-SAM   | 0.687       | 0.572       | 1.310      | 6.090       | 5.164       |
-| FAST-LIO  | **0.349**   | **0.268**   | **2.857**  | **2.093**   | **1.830**   |
+| LIO-SAM   | 0.687       | 0.572       | **1.310**  | 6.090       | 5.164       |
+| FAST-LIO  | **0.349**   | **0.268**   | 2.857      | **2.093**   | **1.830**   |
 
-*Alignment: SE(3) Umeyama, correct_scale=False. RPE delta: 10 frames.*
+*Alignment: SE(3) Umeyama, correct_scale=False. RPE delta: 10 frames. Lower is better in every column; the better value is in bold.*
 
 **FAST-LIO achieves ~2x lower ATE and ~3x lower RPE than LIO-SAM on this dataset with a 6-axis IMU.**
 
@@ -46,11 +46,8 @@ ATE plot shows LIO-SAM with a constant ~1.3m offset in the early trajectory due 
 ![Trajectory XY](results/trajectory_xy.png)
 </details>
 
-<details>
-<summary>ATE Over Time (click to expand)</summary>
-
 ![ATE Comparison](results/ate_comparison.png)
-</details>
+*Absolute trajectory error over time for LIO-SAM and FAST-LIO2 (SE(3) Umeyama alignment, no scale).*
 
 ---
 

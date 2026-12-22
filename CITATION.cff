@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "LIO-SAM vs FAST-LIO Benchmark"
+type: software
+authors:
+  - family-names: "Koç"
+    given-names: "Meryem"
+    alias: "codermery"
+repository-code: "https://github.com/codermery/lio-sam-vs-fast-lio-benchmark"
+license: MIT
+version: "v0.1.0"
